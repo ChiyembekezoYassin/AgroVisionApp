@@ -1,0 +1,194 @@
+{
+  "welcome": "Takulandirani ku AgroVision",
+  "subtitle": "Dongosolo la AI lomwe limazindikira matenda a zipatso. Ikani chithunzi cha chipatso ndipo mudzalandira yankho mwachangu ndi njira zomwe mungapewele.",
+  "startDetection": "Yambani",
+  "features": {
+    "quick": "Kuzindikira Mwachangu",
+    "quickText": "Ikani zithunzi za zipatso ndipo mudzalandira yankho mwachangu.",
+    "history": "Mbiri",
+    "historyText": "Onani zomwe mudazindikira kale ndi kusintha kwa matenda.",
+    "learn": "Dziwani zambiri",
+    "learnText": "Dziwani momwe luso la AI limagwirira ntchito ndi phindu lake."
+  },
+  "impact": {
+    "heading": "Zotsatira Zathu",
+    "accuracy": "Kulondola pa Kuzindikira",
+    "diseases": "Mitundu ya Matenda"
+  },
+  "dailyTip": {
+    "title": "Malangizo a Matenda a nthochi",
+    "close": "Ndazimvetsa"
+  },
+  "nav": {
+    "home": "Kunyumba",
+    "history": "Mbiri",
+    "predict": "Zindikiro",
+    "about": "Zambiri",
+    "help": "Thandizo"
+  },
+  "tips": {
+    "blackSigatoka": "🍌 Chotsani ndi kuwotcha masamba odwala kuti muchepetse kufalikira kwa Black Sigatoka.",
+    "bbTV": "🪲 Yendetsani mphutsi za nthochi kuti muchepetse Banana Bunchy Top Virus (BBTV).",
+    "softRot": "💧 Pewani kusungunuka kwa madzi kuti mupewe Bacterial Soft Rot.",
+    "cleanPlanting": "🌱 Gwiritsani ntchito mbeu zoyeretsa, zopanda kachilombo kuti mupewe BBTV.",
+    "weevils": "🐛 Wonongani ma pseudostem weevils powafulumira ndi kuwotcha zitsamba zomwe zawonongeka.",
+    "potassium": "⚡ Gwiritsani ntchito feteleza wa potaziyamu kuti mupewe zizindikiro za kusowa kwa potaziyamu."
+  },
+  "predict": {
+    "detectionComplete": "Kuzindikira Kwatha",
+    "changeImage": "Sinthani Chithunzi",
+    "fruitType": "Mtundu wa Chipatso",
+    "confidence": "Kudalirika",
+    "condition": "Chikhalidwe",
+    "cause": "Chifukwa",
+    "treatment": "Chithandizo",
+    "saved": "✅ Zotsatira zasungidwa mu mbiri"
+  },
+  "history": {
+    "title": "Mbiri ya Kuzindikira",
+    "subtitle": "Onani zomwe mudazindikira kale pa zipatso ndi kuwona momwe zimachitikira nthawi zosiyanasiyana.",
+    "stats": {
+      "total": "Zonse Zazindikiro",
+      "healthy": "Zipatso Zabwino",
+      "diseases": "Matenda Opezeka",
+      "avgConfidence": "Kudalirika Kwambiri"
+    },
+    "recent": "📋 Zazindikiro Zaposachedwa",
+    "emptyTitle": "Palibe zomwe zapezeka pano",
+    "emptySubtitle": "Yambani kuzindikira zipatso kuti muwone mbiri yanu apa.",
+    "expanded": {
+      "title": "Zambiri Zatsatanetsatane",
+      "fruit": "Mtundu wa Chipatso:",
+      "detection": "Zotsatira za Kuzindikira:",
+      "confidence": "Mulingo wa Kudalirika:",
+      "severity": "Kuchuluka kwa Vuto:",
+      "scanDate": "Tsiku la Kuzindikira:",
+      "recommendations": "Malangizo:",
+      "description": "Kufotokozera:"
+    },
+    "deleteConfirm": {
+      "title": "Chotsani Mbiri",
+      "message": "Mukutsimikiza kuti mukufuna kuchotsa \"{{item}}\"? Zochitika izi sizingabwezeretsedwe.",
+      "cancel": "Lekani",
+      "delete": "Chotsani"
+    }
+  },
+  "about": {
+    "title": "Za AgroVision",
+    "subtitle": "Ukadaulo wa AI wapamwamba wozindikira matenda a zipatso ndi kuyang’anira thanzi la ulimi.",
+
+    "mission": {
+      "title": "Cholinga Chathu",
+      "text": "AgroVision ikufuna kusintha momwe matenda a ulimi amazindikiridwira mwa kupatsa alimi, okonza minda, ndi akatswiri a ulimi kuzindikira matenda a zipatso mwachangu komanso molondola. Ukadaulo wathu wa AI umawathandiza kuzindikira mavuto msanga, kuti apewe kutayika kwa zokolola ndikuonetsetsa kuti ulimi ukupita patsogolo mosamalira chilengedwe."
+    },
+
+    "features": {
+      "ai": {
+        "title": "Kuzindikira kwa AI",
+        "description": "Ma algorithms a Machine Learning ophunzitsidwa ndi zithunzi zambiri za matenda a zipatso kuti apereke kuzindikira kolondola."
+      },
+      "instant": {
+        "title": "Zotsatira Zachangu",
+        "description": "Pezani zotsatira za kuzindikira matenda pasanathe masekondi ndi mulingo wa chikhulupiriro ndi kuchuluka kwa vuto."
+      },
+      "accuracy": {
+        "title": "Kulondola Kodalirika",
+        "description": "95% kulondola komwe kwatsimikiziridwa kudzera mu mayeso ambiri ndi kugwiritsidwa ntchito m’moyo weniweni."
+      },
+      "treatment": {
+        "title": "Maupangiri a Chithandizo",
+        "description": "Pezani malangizo apadera a chithandizo ndi njira zopewera matenda omwe apezeka."
+      }
+    },
+
+    "howItWorks": {
+      "title": "Momwe Zimagwirira Ntchito",
+      "steps": {
+        "upload": {
+          "title": "Kuyika Chithunzi",
+          "description": "Ikani chithunzi choyera cha chipatso chanu chomwe chikuwonetsa zizindikiro zilizonse."
+        },
+        "analysis": {
+          "title": "Kusanthula kwa AI",
+          "description": "Mitundu yathu ya neural networks imasanthula chithunzicho kufufuza zizindikiro za matenda."
+        },
+        "results": {
+          "title": "Zotsatira ndi Maupangiri",
+          "description": "Pezani kuzindikira mwachangu ndi milingo ya chikhulupiriro, njira zothandizira, ndi malangizo opewera."
+        }
+      }
+    },
+
+    "technology": {
+      "title": "Ukadaulo Wathu",
+      "text": "AgroVision imagwiritsa ntchito njira za Machine Learning kuphatikiza Convolutional Neural Networks (CNNs) ndi njira za transfer learning. Mitundu yathu imasinthidwa nthawi zonse ndi data yatsopano kuti ikhale yolondola komanso kuti itambasule mphamvu zozindikira matenda osiyanasiyana a zipatso ndi mikhalidwe ya ulimi."
+    },
+
+    "contact": {
+      "title": "Yambani Lero!",
+      "stats": {
+        "accuracy": "Mulingo wa Kulondola",
+        "offline": "Amapezeka ngakhale osakhala pa intaneti"
+      }
+    }
+  },
+   "help": {
+    "title": "Thandizo & Chithandizo",
+    "subtitle": "Phunzirani momwe mungapezere zotsatira zolondola kuchokera ku AgroVision.",
+    "tips": {
+      "title": "Malangizo Ojambula Zithunzi",
+      "goodLighting": {
+        "title": "Kuwala Kwabwino",
+        "desc": "Jambulani zithunzi m'malo owala bwino kapena kuwala kwachilengedwe kuti mupeze zotsatira zabwino."
+      },
+      "clearFocus": {
+        "title": "Kuyang'ana Bwino",
+        "desc": "Onetsetsani kuti chipatso chikudzaza chithunzi ndipo chikuyang'aniridwa bwino."
+      },
+      "showSymptoms": {
+        "title": "Onetsani Zizindikiro",
+        "desc": "Phatikizani zizindikiro za matenda monga madontho, kusintha kwa mtundu kapena mabala."
+      },
+      "avoidShadows": {
+        "title": "Pewani Mithunzi",
+        "desc": "Chepetsani mithunzi kapena kuwala komwe kungabise zizindikiro zofunika."
+      }
+    },
+    "results": {
+      "title": "Kumvetsa Zotsatira",
+      "confidence": {
+        "title": "Mlingo wa Chitsimikizo",
+        "important": "Zofunika",
+        "veryHigh": "Chitsimikizo Chapamwamba Kwambiri",
+        "high": "Chitsimikizo Chapamwamba",
+        "moderate": "Chitsimikizo Chapakati",
+        "low": "Chitsimikizo Chotsika - Jambulani chithunzi kachiwiri"
+      },
+      "severity": {
+        "title": "Mlingo wa Matenda",
+        "mild": "Gawo loyambirira, njira zopewera zikulimbikitsidwa",
+        "moderate": "Chithandizo chofunikira",
+        "severe": "Thandizo la mwamsanga likufunika"
+      }
+    },
+    "faqTitle": "Mafunso Ofunsidwa Kawirikawiri",
+    "faq": {
+      "q1": "Kuzindikira matenda kulondola bwanji?",
+      "a1": "AI yathu imapeza kulondola kwa 95% kudzera mu maphunziro ambiri a zithunzi za matenda...",
+      "q2": "Ndi zipatso ziti zomwe zimathandizidwa?",
+      "a2": "AgroVision imathandiza kuzindikira maapulo, maoranges, mapichesi, makaloti...",
+      "q3": "Kuwala kwabwino kuli kofunikira bwanji?",
+      "a3": "Kuwala kwabwino kumathandiza kuwona bwino zizindikiro za matenda...",
+      "q4": "Kodi ndingapeze malangizo a chithandizo?",
+      "a4": "Inde! Pamodzi ndi kuzindikira matenda, timapereka malangizo apadera...",
+      "q5": "Kodi ndingachite bwanji kuti kulondola kukwere?",
+      "a5": "Tsatirani malangizo athu ojambula: gwiritsani ntchito kuwala kwabwino..."
+    },
+    "contact": {
+      "title": "Mukufuna Thandizo Lina?",
+      "desc": "Lumikizanani ndi gulu lathu lothandizira kuti mupeze chithandizo chowonjezera.",
+      "email": "📧 Tumizani Imelo",
+      "call": "📞 Itanani"
+    }
+  }
+}

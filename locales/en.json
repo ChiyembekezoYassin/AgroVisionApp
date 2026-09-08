@@ -1,0 +1,194 @@
+{
+  "welcome": "Welcome to AgroVision",
+  "subtitle": "Advanced AI-powered fruit disease detection system. Upload an image of your fruit and get instant diagnosis with treatment recommendations.",
+  "startDetection": "Start Detection",
+  "features": {
+    "quick": "Quick Detection",
+    "quickText": "Upload fruit images and get instant disease detection results.",
+    "history": "History Tracking",
+    "historyText": "View your past predictions and track disease patterns.",
+    "learn": "Learn More",
+    "learnText": "Discover how our AI technology works and its benefits."
+  },
+  "impact": {
+    "heading": "Our Impact",
+    "accuracy": "Detection Accuracy",
+    "diseases": "Disease Types"
+  },
+   "nav": {
+    "home": "Home",
+    "history": "History",
+    "predict": "Predict",
+    "about": "About",
+    "help": "Help"
+  },
+  "dailyTip": {
+    "title": "Banana Disease Tip",
+    "close": "Got it"
+  },
+  "tips": {
+    "blackSigatoka": "🍌 Remove and burn infected leaves to prevent Black Sigatoka spread.",
+    "bbTV": "🪲 Control banana aphids to reduce Banana Bunchy Top Virus (BBTV).",
+    "softRot": "💧 Avoid waterlogging to prevent Bacterial Soft Rot.",
+    "cleanPlanting": "🌱 Use clean, virus-free planting materials to prevent BBTV.",
+    "weevils": "🐛 Destroy pseudostem weevils by cutting and burning infected stems.",
+    "potassium": "⚡ Apply potassium fertilizers to avoid potassium deficiency symptoms."
+  },
+  "predict": {
+    "detectionComplete": "Detection Complete",
+    "changeImage": "Change Image",
+    "fruitType": "Fruit Type",
+    "confidence": "Confidence",
+    "condition": "Condition",
+    "cause": "Cause",
+    "treatment": "Treatment",
+    "saved": "✅ Results saved to prediction history"
+  },
+   "history": {
+    "title": "Prediction History",
+    "subtitle": "View your past fruit disease detection results and track patterns over time.",
+    "stats": {
+      "total": "Total Scans",
+      "healthy": "Healthy Fruits",
+      "diseases": "Diseases Found",
+      "avgConfidence": "Avg Confidence"
+    },
+    "recent": "📋 Recent Predictions",
+    "emptyTitle": "No predictions yet",
+    "emptySubtitle": "Start scanning fruits to see your prediction history here.",
+    "expanded": {
+      "title": "Detailed Information",
+      "fruit": "Fruit Type:",
+      "detection": "Detection Result:",
+      "confidence": "Confidence Level:",
+      "severity": "Severity:",
+      "scanDate": "Scan Date:",
+      "recommendations": "Recommendations:",
+      "description": "Description:"
+    },
+    "deleteConfirm": {
+      "title": "Delete Entry",
+      "message": "Are you sure you want to delete \"{{item}}\"? This action cannot be undone.",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    }
+  },
+  "about": {
+    "title": "About AgroVision",
+    "subtitle": "Advanced AI technology for fruit disease detection and agricultural health monitoring.",
+
+    "mission": {
+      "title": "Our Mission",
+      "text": "AgroVision aims to revolutionize agricultural disease detection by providing farmers, gardeners, and agricultural professionals with instant, accurate fruit disease diagnosis. Our cutting-edge AI technology helps identify problems early, enabling timely treatment and reducing crop losses while promoting sustainable farming practices."
+    },
+
+    "features": {
+      "ai": {
+        "title": "AI-Powered Detection",
+        "description": "Advanced machine learning algorithms trained on thousands of fruit disease images for accurate diagnosis."
+      },
+      "instant": {
+        "title": "Instant Results",
+        "description": "Get disease detection results in seconds with confidence scores and severity assessments."
+      },
+      "accuracy": {
+        "title": "Reliable Accuracy",
+        "description": "95% accuracy rate validated through extensive testing and real-world deployment."
+      },
+      "treatment": {
+        "title": "Treatment Guidance",
+        "description": "Receive specific treatment recommendations and prevention strategies for detected diseases."
+      }
+    },
+
+    "howItWorks": {
+      "title": "How It Works",
+      "steps": {
+        "upload": {
+          "title": "Image Upload",
+          "description": "Upload a clear photo of your fruit showing any visible symptoms or abnormalities."
+        },
+        "analysis": {
+          "title": "AI Analysis",
+          "description": "Our trained neural networks analyze the image for disease patterns and symptoms."
+        },
+        "results": {
+          "title": "Results & Recommendations",
+          "description": "Receive instant diagnosis with confidence scores, treatment options, and prevention tips."
+        }
+      }
+    },
+
+    "technology": {
+      "title": "Our Technology",
+      "text": "AgroVision leverages Machine learning techniques, including Convolutional Neural Networks (CNNs) and transfer learning techniques. Our models are continuously updated with new data to improve accuracy and expand disease detection capabilities across various fruit types and agricultural conditions."
+    },
+
+    "contact": {
+      "title": "Get Started Today!",
+      "stats": {
+        "accuracy": "Accuracy Rate",
+        "offline": "Available offline"
+      }
+    }
+  },
+  "help": {
+    "title": "Help & Support",
+    "subtitle": "Learn how to get the most accurate results from AgroVision.",
+    "tips": {
+      "title": "Photography Tips for Best Results",
+      "goodLighting": {
+        "title": "Good Lighting",
+        "desc": "Take photos in natural daylight or well-lit conditions for best results."
+      },
+      "clearFocus": {
+        "title": "Clear Focus",
+        "desc": "Ensure the fruit fills most of the frame and the image is in sharp focus."
+      },
+      "showSymptoms": {
+        "title": "Show Symptoms",
+        "desc": "Include visible disease symptoms like spots, discoloration, or lesions."
+      },
+      "avoidShadows": {
+        "title": "Avoid Shadows",
+        "desc": "Minimize shadows and reflections that might obscure important details."
+      }
+    },
+    "results": {
+      "title": "Understanding Results",
+      "confidence": {
+        "title": "Confidence Scores",
+        "important": "Important",
+        "veryHigh": "Very High Confidence",
+        "high": "High Confidence",
+        "moderate": "Moderate Confidence",
+        "low": "Low Confidence - Consider retaking photo"
+      },
+      "severity": {
+        "title": "Severity Levels",
+        "mild": "Early stage, preventive measures recommended",
+        "moderate": "Active treatment needed",
+        "severe": "Immediate intervention required"
+      }
+    },
+    "faqTitle": "Frequently Asked Questions",
+    "faq": {
+      "q1": "How accurate is the disease detection?",
+      "a1": "Our AI model achieves 95% accuracy through extensive training on thousands of fruit disease images...",
+      "q2": "What fruit types are supported?",
+      "a2": "AgroVision currently supports detection for apples, oranges, peaches, cherries...",
+      "q3": "Why is good lighting important?",
+      "a3": "Proper lighting ensures that disease symptoms, discoloration, and texture changes are clearly visible...",
+      "q4": "Can I get treatment recommendations?",
+      "a4": "Yes! Along with disease detection, we provide specific treatment recommendations...",
+      "q5": "How do I improve detection accuracy?",
+      "a5": "Follow our photography tips: use good lighting, ensure clear focus..."
+    },
+    "contact": {
+      "title": "Need More Help?",
+      "desc": "Contact our support team for further assistance.",
+      "email": "📧 Email Support",
+      "call": "📞 Call Support"
+    }
+  }
+}
